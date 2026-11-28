@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="t"><title id="t">Design Jam creative coding poster with an abstract typographic grid</title>
+<defs><pattern id="a" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 12 0" stroke="#d7f6b7" stroke-width="1.1"/></pattern><clipPath id="c"><rect x="0" y="0" width="480" height="240"/></clipPath></defs>
+<g clip-path="url(#c)"><path fill="#3c2654" d="M0 0h480v240H0z"/>
+<path d="M0 191h480m-480-63h480m-480-64h480M96 0v240M192 0v240M288 0v240M384 0v240" stroke="#7f6592" stroke-width=".65"/>
+<path d="m-30 200 163-97 23 40L-7 240z" fill="url(#a)"/>
+<g transform="translate(391 105)"><path d="m0-83 11 45 31-34-13 45 45-13-34 31 46 10-46 12 34 31-45-13 13 45L11 42 0 88-12 42l-32 34 14-45-45 13 34-31-46-12 46-10-34-31 45 13-14-45 32 34z" fill="#b99ae9" stroke="#ddc7ff" stroke-width="1.6"/><circle r="21" cy="2" fill="#3c2654" stroke="#d2f5a6" stroke-width="2"/></g>
+<g fill="#d6f4b5" font-family="Arial,Helvetica,sans-serif" font-size="80" font-weight="bold" letter-spacing="-5"><text x="24" y="99">Design</text><text x="24" y="172">Jam.</text></g>
+<path d="M28 198h242" stroke="#b49bc5"/><text x="28" y="219" fill="#eddfef" font-size="11" font-weight="bold" font-family="Arial,Helvetica,sans-serif" letter-spacing="2">CSI  /  CREATIVE CODING</text>
+<g fill="none" stroke="#d4f0b7" stroke-width="2"><path d="m344 207 8-7 8 7m-16 7 8-7 8 7m47-6 9-7m-9 14 9-7"/><rect x="374" y="200" width="13" height="13" transform="rotate(45 380 206)"/></g></g></svg>
